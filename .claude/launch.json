@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "api", "runtimeExecutable": "npm", "runtimeArgs": ["run", "api"], "port": 3333 },
+    { "name": "app", "runtimeExecutable": "npm", "runtimeArgs": ["run", "app"], "port": 8081 }
+  ]
+}

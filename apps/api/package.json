@@ -1,0 +1,26 @@
+{
+  "name": "@meifacil/api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --watch src/servidor.ts",
+    "start": "node --env-file-if-exists=.env src/servidor.ts",
+    "receita:testar": "node --env-file-if-exists=.env src/testar-integra.ts",
+    "receita:demo": "node src/testar-integra.ts --demo",
+    "seed": "node --env-file-if-exists=.env src/seed.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.24.0",
+    "@electric-sql/pglite": "^0.6.4",
+    "@fastify/cors": "^11.4.3",
+    "@fastify/helmet": "^13.2.1",
+    "@fastify/rate-limit": "^11.3.1",
+    "@meifacil/regras": "^1.0.0",
+    "fastify": "^5.12.10",
+    "nodemailer": "^11.1.0",
+    "pg": "^8.23.1",
+    "unpdf": "^3.1.0",
+    "zod": "^4.6.7"
+  }
+}

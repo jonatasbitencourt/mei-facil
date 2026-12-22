@@ -1,0 +1,27 @@
+{
+  "name": "mei-facil",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/api"
+  ],
+  "scripts": {
+    "api": "npm run dev -w apps/api",
+    "seed": "npm run seed -w apps/api",
+    "receita:testar": "npm run receita:testar -w apps/api --",
+    "receita:demo": "npm run receita:demo -w apps/api",
+    "app": "npm --prefix apps/mobile run web",
+    "test": "node --test \"packages/regras/test/*.test.ts\" \"apps/api/test/*.test.ts\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit && npm --prefix apps/mobile run typecheck"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/nodemailer": "^8.0.2",
+    "@types/pg": "^8.23.1",
+    "typescript": "^6.0.3"
+  }
+}
